@@ -34,4 +34,3 @@ src/wire.rs 摘自 [Baozi 的 doh.rs](https://github.com/Summe-rsnow/Baozi/blob/
 ## 许可
 
 本项目原创部分使用 [MITNC-1.1](LICENSE)；第三方代码按其原许可授权，详见上文。MITNC-1.1 允许商业使用，但对符合协议定义的受限方保留权利。
-
